@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Conda / Jupyter
+.conda/
+.ipynb_checkpoints/
+
+# Downloaded models - large, re-downloaded via transformers, never committed
+models/
+*.bin
+*.safetensors
+
+# Run outputs - generated locally; keep the repo clean
+# (commit a sample report deliberately with `git add -f` if you want one public)
+results/*.json
+results/*.md
+
+# Secrets / local config
+.env
+*.pem
+*.key

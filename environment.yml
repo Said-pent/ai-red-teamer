@@ -1,0 +1,38 @@
+# Recreate the intended env for this project (HTB Academy AI Red Teamer,
+# module "Applications of AI in InfoSec" - Environment Setup).
+#   conda env create -f environment.yml
+#   conda activate ai
+# Env already exists on Said's laptop (created 2026-12-02, Python 3.11.18,
+# conda 26.9.4, Miniconda via Scoop). This file is the reproducible record
+# of the intended setup, so the project can be rebuilt on a future machine.
+name: ai
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - transformers
+  - datasets
+  - tokenizers
+  - accelerate
+  - evaluate
+  - optimum
+  - huggingface_hub
+  - nltk
+  - category_encoders
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4
+  - pip
+  - pip:
+      - requests
+      - requests_toolbelt
